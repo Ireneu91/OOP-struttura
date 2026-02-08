@@ -1,0 +1,32 @@
+<div class="container">
+    <h3 class="my-4">Registrazione utente</h3>
+    <form method="POST">   <!-- richiesta al server (lasciando vuoto action="" il server manderà lo stesso indirizzo della pagina, solo in POST) -->
+        <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Username</label>
+        <input required name="username" type="text" class="form-control" id="exampleFormControlInput1" placeholder="Username">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlInput2" class="form-label">Email</label>
+        <input required name="email" type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlinput3" class="form-label">Password</label>
+        <input required name="password" type="password" class="form-control" id="exampleFormControlControlinput2" placeholder="password"></input>
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlInput4" class="form-label">Nome</label>
+        <input required name="nome" type="text" class="form-control" id="exampleFormControlInput1" placeholder="nome">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlInput5" class="form-label">Cognome</label>
+        <input required name="cognome" type="text" class="form-control" id="exampleFormControlInput1" placeholder="cognome">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlinput6" class="form-label">Data di nascita</label>
+        <input required name="data_nascita" type="date" class="form-control" id="exampleFormControlControlinput2" placeholder="0/00/0000"></input>
+        </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-success">Sign in</button>
+        </div>
+    </form>
+</div>

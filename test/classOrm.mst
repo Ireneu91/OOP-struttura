@@ -1,0 +1,38 @@
+<?php
+/* 
+*  ClassName: {{classname}}
+*  Generated: {{date}}
+*  Author: {{author}}
+*  Table: {{table}}
+*  Database: {{database}}
+*/
+
+define("{{macro}}","{{table}}");
+
+class {{classname}} extends DBObject
+{
+	{{#attributes}}
+	protected ${{.}};
+	{{/attributes}}
+
+	// Class Constructor
+	public function __construct() {
+		parent::__construct({{macro}});
+		return $this;
+	}
+//Getter methods
+{{#attributes}}
+	function get{{.}}(){
+		return $this->{{.}};
+	}
+{{/attributes}}
+
+//Setter methods
+{{#attributes}}
+	function set{{.}}($value){
+		$this->{{.}}=$value;
+	}
+{{/attributes}}
+
+}
+

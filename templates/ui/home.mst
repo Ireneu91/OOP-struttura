@@ -1,0 +1,8 @@
+<main id="container">
+    <div id="riga" class="row">
+        <h1>{{titolo_pagina}}</h1>
+        <h2>{{sottotitolo}}</h2>
+        <p>{{descrizione}}
+        </p>
+    </div>
+</main>

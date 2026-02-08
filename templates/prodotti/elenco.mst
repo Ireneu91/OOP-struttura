@@ -1,0 +1,7 @@
+{{#Prodotti}}
+    {{> prodotti/prodotto}}
+{{/Prodotti}}
+
+{{^Prodotti}}
+
+{{/Prodotti}}

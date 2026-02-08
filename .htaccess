@@ -1,0 +1,7 @@
+RewriteEngine On
+
+RewriteBase /OOP-struttura/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /OOP-struttura/index.php [QSA,L]

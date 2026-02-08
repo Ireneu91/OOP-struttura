@@ -1,0 +1,31 @@
+<section id="medagliere">
+    <main class="container">
+        <form method="POST" action="medagliere">
+            <h1>Medagliere</h1>
+
+            <label for="squadra">Seleziona la squadra:</label>
+            <select required name="squadra" class="form-select form-select-lg mb-3" aria-label="Large select example">
+                <option selected value="">Squadra</option>
+                <option value="italia">Italia</option>
+                <option value="francia">Francia</option>
+                {{!-- <option value="irlanda">Irlanda</option>
+                <option value="spagna">Spagna</option>
+                <option value="cina">Cina</option>
+                <option value="Marocco">Marocco</option>
+                <option value="Perù">Perù</option>
+                <option value="Canada">Canada</option>
+                <option value="Finlandia">Finlandia</option> --}}
+            </select>
+
+            <label for="medaglia">Seleziona la medaglia:</label>
+            <select required name="medaglia" class="form-select form-select-sm" aria-label="Small select example">
+                <option selected value="">Medaglia</option>
+                <option value="oro">Oro</option>
+                <option value="argento">Argento</option>
+                <option value="bronzo">Bronzo</option>
+            </select>
+
+            <button type="submit" class="btn btn-success">Aggiungi medaglia alla squadra</button>
+        </form>
+    </main>
+</section>

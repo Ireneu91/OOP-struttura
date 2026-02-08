@@ -1,0 +1,13 @@
+<b>Codice</b>: {{getCodice}}<br>
+Descrizione: {{getDescrizione}}<br>
+
+{{#getMateriale}}
+Materiale: {{getMateriale}}<br>
+{{/getMateriale}}
+
+{{#getDataScadenza}}
+Data Scadenza: {{getDataScadenza}}<br>
+{{/getDataScadenza}}
+
+Prezzo: € {{getPrezzo}}<br>
+Prezzo scontato: € {{applicaSconto}}<br><br>

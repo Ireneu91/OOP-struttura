@@ -1,0 +1,16 @@
+<div class="container">
+    <h3 class="my-4">Accesso utente</h3>
+    <form method="POST" action="accedi">   <!-- richiesta al server, poi index, poi router e poi su post_contatti -->
+        <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Email utente</label>
+        <input required name="email" type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+        </div>
+        <div class="mb-3">
+        <label for="exampleFormControlinput2" class="form-label">Password</label>
+        <input required name="password" type="password" class="form-control" id="exampleFormControlControlinput2" placeholder="password"></input>
+        </div>
+        <div class="mb-3">
+            <button type="submit" class="btn btn-success">Sign in</button>
+        </div>
+    </form>
+</div>

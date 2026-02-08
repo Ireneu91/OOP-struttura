@@ -1,0 +1,7 @@
+RewriteEngine On
+
+RewriteBase /OOP5/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /OOP5/index.php [QSA,L]

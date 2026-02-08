@@ -1,0 +1,13 @@
+<div class="container">
+    <div class="row">
+    {{#Prodotti}}
+        <div class="col">
+        {{> prodotti/prodotto}}
+        </div>
+    {{/Prodotti}}
+
+    {{^Prodotti}}
+
+    {{/Prodotti}}
+    </div>
+</div>
