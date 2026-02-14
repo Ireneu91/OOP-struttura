@@ -6,17 +6,17 @@ class Menu extends PageElement{
     {
         if(count($data)==0)
         {
-            include __DIR__."/../menu.php";
+            //Aggiungere la logica di gestione
+            //del tipo di menu collegato al ruolo utente
+            //menu.php => è l'utente anonimo
+            if(UserAccessHandler::isLogged()){
+                include __DIR__."/../menu/user.php";            
+            }    
+            else
+                include __DIR__."/../menu/menu.php";
             $data = $menu;
         }    
         parent::__construct($template,$data);
-        $this->data['olimpiadi']=[];
-    }
-
-    function addImage($src, $alt){
-
-        $this->data['olimpiadi'][]=["src"=>$src,"alt"=>$alt];
-                
     }
 
 }

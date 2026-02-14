@@ -3,7 +3,7 @@
 require __DIR__ . '/../autoload.php';
 require __DIR__ . '/../config.php';
 
-$dbName = "oop";
+$dbName = "medagliere";
 $author = "Irene Ucciero";
 $query = "SHOW TABLES";
 //$query2 = "USE $database;";

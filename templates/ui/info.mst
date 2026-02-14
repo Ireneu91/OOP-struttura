@@ -1,0 +1,7 @@
+<main>
+    <div id="container" class="row text-center">
+        <h1 class="mt-4">{{titolo_pagina}}</h1>
+        <h2 class="text-primary"><strong>{{sottotitolo}}</strong></h2>
+        <p>{{descrizione}}</p>
+    </div>
+</main>

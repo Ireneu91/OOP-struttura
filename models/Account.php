@@ -1,10 +1,10 @@
 <?php
 /* 
 *  ClassName: Account
-*  Generated: 2026-01-28 16:14:44
+*  Generated: 2026-01-28 16:14:11
 *  Author: Irene Ucciero
 *  Table: account
-*  Database: oop
+*  Database: medagliere
 */
 
 define("ACCOUNT_TABLE","account");

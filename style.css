@@ -70,10 +70,29 @@ nav .container-fluid a:hover,
 }
 
 #medagliere label,
+#medagliere select,
+input {
+    border-radius: 50px!important;
+    font-size: 17px;
+    padding: 10px 10px 10px 20px;
+}
+
+#medagliere select,
+input { border: 1px solid #038ac9!important; }
+
+#medagliere label,
 #medagliere button {
     margin-top: 20px;
     margin-bottom: 10px;
+    border-radius: 50px!important;
 }
+
+button {
+     border-radius: 50px!important;
+     padding: 10px 20px!important;
+     text-transform: uppercase;
+     font-weight: 800;
+     }
 
 footer {
     width: 100%;
@@ -112,8 +131,18 @@ table#messages thead th { text-transform: capitalize; }
     margin-right: 10px;
 }
 
-
-
+.fascia_colorata {
+    width: 100%;
+    height: auto;
+    background-color: rgb(13, 115, 223);
+    background-image: url("./images/sfondo-fascia.jpg");
+    background-position: 50% 40%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 20px;
+    color: #FFF;
+}
 
 
 

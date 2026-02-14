@@ -17,6 +17,10 @@ $routes['GET']=[
         'callable'=>'MedagliereController:medagliere'    
     ],
     [
+        'pattern'=>'/riepilogo',
+        'callable'=>'RiepilogoController:riepilogo'    
+    ],
+    [
         'pattern'=>'/info',
         'callable'=>'InfoController:info'    
     ],
@@ -26,7 +30,15 @@ $routes['GET']=[
     ],
     [
         'pattern'=>'/user/registration',
-        'callable'=>'UserRegistrationController:index'
+        'callable'=>'UserRegistrationController:index'    
+    ],
+    [
+        'pattern'=>'/login',
+        'callable'=>'AccountController:login'    
+    ],
+    [
+        'pattern'=>'/logout',
+        'callable'=>'AccountController:logout'    
     ]
 
 ];
@@ -38,13 +50,13 @@ $routes['POST']=[
         'callable'=>'MedagliereController:post_medagliere'   
     ],
     [
-        'pattern'=>'/contatti',
-        'callable'=>'ContattiController:post'    
+        'pattern'=>'/user/registration',
+        'callable'=>'UserRegistrationController:registration'    
     ],
     [
-        'pattern'=>'/user/registration',
-        'callable'=>'UserRegistrationController:registration'
-    ]
+        'pattern'=>'/login',
+        'callable'=>'AccountController:doLogin'    
+    ],
 ];
 
 //Elenco delle rotte chiamate con PUT

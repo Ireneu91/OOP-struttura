@@ -5,8 +5,8 @@ class PageConfigurator{
     protected $page;
     static protected $instance = null;
 
-   // ? vuol dire che può essere Page oppure null
-    function __construct(?Page $page=null){
+   // function __construct(?Page $page=null){
+    function __construct(Page $page=null){
         $this->page = $page;
     }
 

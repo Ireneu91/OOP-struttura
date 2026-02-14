@@ -1,0 +1,19 @@
+<div id="container">
+    <h3 class="my-4">Riepilogo:</h3>
+    <table id="riepilogo" class="table table-dark table-striped">
+        <thead>
+            <tr>
+                <th>Squadra</th>
+                <th>🏅 Totale</th>
+                <th>🥇 Oro</th>
+                <th>🥈 Argento</th>
+                <th>🥉 Bronzo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            {{tabella_body}}
+            </tr>
+        </tbody>
+    </table>
+</div>

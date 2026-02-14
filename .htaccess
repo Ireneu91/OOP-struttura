@@ -1,7 +1,7 @@
 RewriteEngine On
 
-RewriteBase /OOP-struttura/
+RewriteBase /OOP-medagliere/
 
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ /OOP-struttura/index.php [QSA,L]
+RewriteRule ^(.*)$ /OOP-medagliere/index.php [QSA,L]

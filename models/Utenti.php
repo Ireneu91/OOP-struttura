@@ -1,10 +1,10 @@
 <?php
 /* 
 *  ClassName: Utenti
-*  Generated: 2026-01-28 16:14:44
+*  Generated: 2026-01-28 16:14:11
 *  Author: Irene Ucciero
 *  Table: utenti
-*  Database: oop
+*  Database: medagliere
 */
 
 define("UTENTI_TABLE","utenti");

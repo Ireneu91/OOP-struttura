@@ -36,7 +36,7 @@ if(!isset($options['t']) || !isset($options['d'])){
     exit;
 }
 
-if(isset($options['a'])){
+if(!isset($options['a'])){
     $options['a'] = "Irene Ucciero";
     echo "Starting".PHP_EOL;
 }
@@ -76,7 +76,7 @@ $template = "classOrm.mst";
 $engine = TemplateEngine::instance();
 $classStr = $engine->render($template,$data);
 // funzione php che rende nome del file e contenuto
-file_put_contents("$class.php",$classStr);
+file_put_contents("../models/$class.php",$classStr);
 $tfin = microtime(true); // per capire quanto tempo impiega il codice a generare questa classe partendo da una tabella
 echo "End building in".PHP_EOL;
 echo round($tfin-$tin,2)." sec".PHP_EOL;

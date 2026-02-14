@@ -8,7 +8,7 @@ class InfoController extends Controller
   
         $page = PageConfigurator::instance()->getPage();
         $page->setTitle("Info");
-        $page->add("content",new InfoView("ui/home"));
+        $page->add("content",new InfoView("ui/info"));
         
         
          
