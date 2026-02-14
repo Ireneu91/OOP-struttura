@@ -28,7 +28,7 @@ class HomeController extends Controller
         $classifica = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
             foreach($classifica as $k => $singolo){
-                $classifica[$k]['squadra'] = str_replace('_', ' ', $classifica[$k]['squadra']);
+                $classifica[$k]['squadra'] = ucfirst(str_replace('_', ' ', $classifica[$k]['squadra']));
                 $classifica[$k]['posizione'] = $k + 1;
         }
 
